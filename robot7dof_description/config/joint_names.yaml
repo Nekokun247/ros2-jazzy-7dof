@@ -1,0 +1,3 @@
+# Thu tu khop dung chung cho node cau noi, MoveIt va bao cao
+arm_joints: [joint1, joint2, joint3, joint4, joint5, joint6, joint7]
+gripper_joint: right_joint        # left_joint mimic right_joint

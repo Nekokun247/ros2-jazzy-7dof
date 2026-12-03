@@ -1,0 +1,9 @@
+{
+    "cmake.sourceDirectory": "/wsl.localhost/Ubuntu-24.04/home/huydq/ros2_ws/src/ros2-jazzy-7dof/robot7dof_bringup",
+    "C_Cpp.default.compileCommands": "${env:HOME}/ros2_ws/build/compile_commands.json",
+    "C_Cpp.default.cppStandard": "c++17",
+    "python.analysis.extraPaths": [
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "files.eol": "\n"
+}
